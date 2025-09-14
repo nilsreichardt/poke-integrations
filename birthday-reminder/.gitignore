@@ -1,0 +1,11 @@
+# Virtual environment
+venv/
+__pycache__/
+.pytest_cache/
+
+# Environment variables
+.env
+
+# Google API credentials
+credentials.json
+token*.json
